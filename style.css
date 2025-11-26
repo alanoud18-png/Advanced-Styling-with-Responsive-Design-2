@@ -1,0 +1,131 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f5f5f5;
+    color: #222222;
+}
+
+header {
+    margin: 0 auto 24px auto;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 2rem;
+}
+
+header p {
+    margin-top: 0;
+    line-height: 1.5;
+}
+
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;  
+    gap: 10px;                   
+}
+
+
+main figure {
+    margin: 0;
+    padding: 8px;
+    background-color: #ffffff;
+    border: 2px solid #333333;
+    border-radius: 8px;
+    text-align: center;
+}
+
+main img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+main figcaption {
+    margin-top: 6px;
+    font-weight: 600;
+}
+
+footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 0.9rem;
+}
+
+
+@media screen and (min-width: 772px) {
+
+    main {
+        grid-template-columns: 1fr 1fr;  
+    }
+
+   
+    main figure {
+        border-radius: 50%;
+        overflow: hidden;  
+    }
+
+    
+    main figure:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+
+@media screen and (min-width: 992px) {
+
+   
+    main figure {
+        border-radius: 0;
+    }
+
+   
+    main figure:nth-child(3n) {
+        grid-column: 1 / -1;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition: none !important;
+    }
+}
+
+
+@media (prefers-color-scheme: dark) {
+
+    body {
+        background-color: #111111;
+        color: #f5f5c0;   
+    }
+
+    main figure {
+        background-color: #222222; 
+        color: #f5f5c0;           
+        border-color: #000000;    
+    }
+
+    a {
+        color: #f5f58a;
+    }
+}
+
